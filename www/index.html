@@ -12,31 +12,36 @@
         [data-theme="light"] { --bg-main: #f6f3eb; --bg-card: #ffffff; --bg-nav: #ebe5d5; --accent: #1b5e20; --accent-text: #ffffff; --text-light: #1c2826; --text-muted: #5c6b68; --block-bg: #f0ece1; }
         [data-theme="amoled"] { --bg-main: #000000; --bg-card: #141414; --bg-nav: #0a0a0a; --accent: #e0e0e0; --accent-text: #000000; --text-light: #ffffff; --text-muted: #888888; --block-bg: rgba(255, 255, 255, 0.05); }
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-        body { font-family: 'Tajawal', sans-serif; background-color: var(--bg-main); color: var(--text-light); min-height: 100vh; display: flex; flex-direction: column; padding: 15px 20px 85px 20px; transition: 0.35s; }
+        body { font-family: 'Tajawal', sans-serif; background-color: var(--bg-main); color: var(--text-light); min-height: 100vh; display: flex; flex-direction: column; padding: 15px 20px 90px 20px; transition: 0.35s; }
         .theme-bar { display: flex; justify-content: center; gap: 12px; padding: 8px 0; }
         .theme-dot { width: 24px; height: 24px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.4); cursor: pointer; transition: 0.2s; }
         .theme-dot.active { transform: scale(1.22); border-color: var(--accent); box-shadow: 0 0 8px var(--accent); }
-        header { text-align: center; padding: 10px 0 22px; }
+        header { text-align: center; padding: 10px 0 20px; }
         header h1 { font-family: 'Amiri', serif; font-size: 2.3rem; color: var(--accent); }
         header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 4px; }
         .section-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 16px; text-align: center; }
-        .feelings-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-        .feeling-card { background: var(--bg-card); border: 1px solid rgba(150, 150, 150, 0.2); border-radius: 18px; padding: 22px 12px; text-align: center; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 15px rgba(0,0,0,0.12); }
+        .feelings-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .feeling-card { background: var(--bg-card); border: 1px solid rgba(150, 150, 150, 0.2); border-radius: 18px; padding: 18px 10px; text-align: center; cursor: pointer; transition: 0.2s; box-shadow: 0 4px 15px rgba(0,0,0,0.12); }
         .feeling-card:active { transform: scale(0.96); border-color: var(--accent); }
-        .feeling-icon { font-size: 2.1rem; margin-bottom: 10px; display: block; }
-        .feeling-name { font-size: 1.05rem; font-weight: 700; }
+        .feeling-icon { font-size: 2rem; margin-bottom: 8px; display: block; }
+        .feeling-name { font-size: 1rem; font-weight: 700; }
         #remedy-screen, #athar-screen { display: none; animation: fadeIn 0.3s ease; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-        .back-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 8px 16px; border-radius: 12px; font-family: 'Tajawal', sans-serif; font-size: 0.9rem; margin-bottom: 18px; cursor: pointer; }
+        .back-btn { background: none; border: 1px solid var(--accent); color: var(--accent); padding: 8px 16px; border-radius: 12px; font-family: 'Tajawal', sans-serif; font-size: 0.9rem; margin-bottom: 16px; cursor: pointer; }
         .remedy-box { background: var(--bg-card); border-radius: 20px; padding: 20px; border-top: 3px solid var(--accent); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
         .remedy-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-        .remedy-title { font-size: 1.25rem; color: var(--accent); font-weight: 700; }
+        .remedy-title { font-size: 1.2rem; color: var(--accent); font-weight: 700; }
         .audio-btn { background: var(--accent); color: var(--accent-text); border: none; padding: 8px 14px; border-radius: 20px; font-family: 'Tajawal', sans-serif; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
         .card-block { background: var(--block-bg); padding: 14px; border-radius: 14px; margin-bottom: 12px; }
         .block-label { font-size: 0.8rem; color: var(--accent); margin-bottom: 6px; font-weight: 700; }
-        .quran-text { font-family: 'Amiri', serif; font-size: 1.35rem; line-height: 1.8; }
+        .quran-text { font-family: 'Amiri', serif; font-size: 1.3rem; line-height: 1.8; }
         .source-tag { display: block; font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
-        .action-text, .dua-text { font-size: 1rem; line-height: 1.65; }
+        .action-text, .dua-text { font-size: 0.98rem; line-height: 1.65; }
+        .athar-counter { background: var(--block-bg); padding: 12px; border-radius: 14px; text-align: center; margin-bottom: 16px; font-size: 0.95rem; }
+        .athar-counter span { color: var(--accent); font-weight: 700; font-size: 1.2rem; }
+        .athar-actions { display: flex; gap: 10px; margin-top: 16px; }
+        .btn-done { flex: 2; background: var(--accent); color: var(--accent-text); border: none; padding: 12px; border-radius: 14px; font-family: 'Tajawal', sans-serif; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+        .btn-next { flex: 1; background: none; border: 1px solid var(--accent); color: var(--accent); padding: 12px; border-radius: 14px; font-family: 'Tajawal', sans-serif; font-size: 0.9rem; cursor: pointer; }
         .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: var(--bg-nav); border-top: 1px solid rgba(150, 150, 150, 0.15); display: flex; justify-content: space-around; padding: 10px 0; z-index: 100; }
         .nav-item { background: none; border: none; color: var(--text-muted); font-family: 'Tajawal', sans-serif; font-size: 0.85rem; display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; }
         .nav-item.active { color: var(--accent); font-weight: 700; }
@@ -63,6 +68,10 @@
             <div class="feeling-card" onclick="openRemedy('injustice')"><span class="feeling-icon">⚖️</span><span class="feeling-name">شعور بالظلم</span></div>
             <div class="feeling-card" onclick="openRemedy('laziness')"><span class="feeling-icon">⏳</span><span class="feeling-name">فتور وكسل</span></div>
             <div class="feeling-card" onclick="openRemedy('rizq')"><span class="feeling-icon">🌱</span><span class="feeling-name">همّ الرزق</span></div>
+            <div class="feeling-card" onclick="openRemedy('confusion')"><span class="feeling-icon">🧭</span><span class="feeling-name">حيرة في قرار</span></div>
+            <div class="feeling-card" onclick="openRemedy('future')"><span class="feeling-icon">🔮</span><span class="feeling-name">خوف من المستقبل</span></div>
+            <div class="feeling-card" onclick="openRemedy('insomnia')"><span class="feeling-icon">🌙</span><span class="feeling-name">صعوبة النوم</span></div>
+            <div class="feeling-card" onclick="openRemedy('loneliness')"><span class="feeling-icon">🕊️</span><span class="feeling-name">شعور بالوحدة</span></div>
         </div>
     </div>
     <div id="remedy-screen">
@@ -88,15 +97,29 @@
         </div>
     </div>
     <div id="athar-screen">
-        <div class="remedy-box" style="text-align: center; padding: 35px 20px;">
-            <span style="font-size: 2.5rem;">✨</span>
-            <h2 style="color: var(--accent); margin: 12px 0;">قسم أثر (الخبيئة)</h2>
-            <p style="color: var(--text-muted); line-height: 1.7;">هنا سنضيف في التحديث القادم مهام العبادات القلبية الخفية التي بينك وبين الله فقط.</p>
+        <div class="athar-counter">خبيئاتك السرية بينك وبين الله: <span id="athar-count">0</span></div>
+        <div class="remedy-box">
+            <div class="remedy-header">
+                <div class="remedy-title">✨ مهمة الخبيئة اليومية</div>
+                <button class="audio-btn" onclick="speakAthar()">🔊 استماع</button>
+            </div>
+            <div class="card-block">
+                <div class="block-label">🤫 عبادة القلب الخفية</div>
+                <div class="action-text" id="athar-task" style="font-size: 1.1rem; font-weight: 700;"></div>
+            </div>
+            <div class="card-block">
+                <div class="block-label">💎 الأثر في قلبك</div>
+                <div class="action-text" id="athar-benefit"></div>
+            </div>
+            <div class="athar-actions">
+                <button class="btn-done" onclick="completeAthar()">✅ أتممتها سراً لله</button>
+                <button class="btn-next" onclick="nextAthar()">🔄 مهمة أخرى</button>
+            </div>
         </div>
     </div>
     <nav class="bottom-nav">
         <button class="nav-item active" id="nav-home" onclick="switchTab('home')"><span>🏠</span><span>المشاعر</span></button>
-        <button class="nav-item" id="nav-athar" onclick="switchTab('athar')"><span>✨</span><span>أثر (قريباً)</span></button>
+        <button class="nav-item" id="nav-athar" onclick="switchTab('athar')"><span>✨</span><span>أثر (الخبيئة)</span></button>
     </nav>
     <script>
         function setTheme(themeName, el) {
@@ -114,14 +137,51 @@
             dots.forEach(d => d.classList.remove('active'));
             if (dots[map[savedTheme]]) dots[map[savedTheme]].classList.add('active');
         }
+
         const remedies = {
             anger: { title: "عند الغضب والانفعال", scripture: "«وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ»", source: "سورة آل عمران - آية 134", action: "غيّر وضعيتك فوراً؛ إن كنت واقفاً فاجلس، واستعذ بالله من الشيطان الرجيم، واغسل وجهك بماء بارد لتهدئة حرارة الغضب.", dua: "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي، وَأَذْهِبْ غَيْظَ قَلْبِي، وَأَجِرْنِي مِنَ الشَّيْطَانِ." },
             anxiety: { title: "عند القلق والتوتر", scripture: "«أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ»", source: "سورة الرعد - آية 28", action: "خذ نفساً عميقاً بهدوء، واستشعر أن الأمر كله بيد الله وحده، وردّد: (حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم) 7 مرات.", dua: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ." },
             sadness: { title: "عند الحزن وضيق الصدر", scripture: "«لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا»", source: "سورة التوبة - آية 40", action: "ارفع رأسك للسماء وتذكر أن كل ألم يمر بك هو رفعة لدرجاتك وتكفير لسيئاتك، وتوضأ وصلِّ ركعتين خفيفتين تناجي فيهما ربك.", dua: "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ." },
             injustice: { title: "عند الشعور بالظلم", scripture: "«وَلَا تَحْسَبَنَّ اللَّهَ غَافِلًا عَمَّا يَعْمَلُ الظَّالِمُونَ»", source: "سورة إبراهيم - آية 42", action: "كفّ عن الجدال العقيم الآن، وفوّض أمرك كله إلى القوي العزيز؛ فإن دعوة المظلوم ليس بينها وبين الله حجاب.", dua: "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ، اللَّهُمَّ اكْفِنِيهِمْ بِمَا شِئْتَ." },
             laziness: { title: "عند الفتور والكسل", scripture: "«وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَىٰ * وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ»", source: "سورة النجم - آية 39-40", action: "ابدأ بأصغر مهمة أمامك لمدة دقيقتين فقط مستعيناً بالله، وجدّد نيتك بأن قيامك للعمل عبادة يحبها الله.", dua: "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ." },
-            rizq: { title: "عند همّ الرزق", scripture: "«وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا * وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ»", source: "سورة الطلاق - آية 2-3", action: "أكثر من الاستغفار في هذه الدقيقة بنية فتح الأبواب، وتصدق ولو بالقليل مما تملك؛ فالصدقة برهان اليقين.", dua: "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ." }
+            rizq: { title: "عند همّ الرزق", scripture: "«وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا * وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ»", source: "سورة الطلاق - آية 2-3", action: "أكثر من الاستغفار في هذه الدقيقة بنية فتح الأبواب، وتصدق ولو بالقليل مما تملك؛ فالصدقة برهان اليقين.", dua: "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ." },
+            confusion: { title: "عند الحيرة في قرار", scripture: "«وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ ۖ وَعَسَىٰ أَن تُحِبُّوا شَيْئًا وَهُوَ شَرٌّ لَّكُمْ ۗ وَاللَّهُ يَعْلَمُ وَأَنتُمْ لَا تَعْلَمُونَ»", source: "سورة البقرة - آية 216", action: "توضأ وصلِّ ركعتين من غير الفريضة، واقرأ دعاء الاستخارة بيقين، ثم امضِ في الأمر متوكلاً على الله ولا تلتفت للوساوس.", dua: "اللَّهُمَّ خِرْ لِي وَاخْتَرْ لِي، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ." },
+            future: { title: "عند الخوف من المستقبل", scripture: "«أَلَيْسَ اللَّهُ بِكَافٍ عَبْدَهُ»", source: "سورة الزمر - آية 36", action: "تذكر أن الله الذي رعاك في الماضي وأنت جنين وطفل، لن يضيعك في المستقبل أبداً؛ ركّز فقط في واجب ساعتك الحالية.", dua: "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ." },
+            insomnia: { title: "عند صعوبة النوم والأرق", scripture: "«إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ»", source: "سورة الأنفال - آية 11", action: "انفض فراشك، نم على شقك الأيمن، اجمع كفيك واقرأ المعوذات وامسح بهما جسدك، وسبّح 33 واحمد 33 وكبّر 34.", dua: "اللَّهُمَّ غَارَتِ النُّجُومُ، وَهَدَأَتِ الْعُيُونُ، وَأَنْتَ حَيٌّ قَيُّومٌ، أَهْدِئْ لَيْلِي وَأَنِمْ عَيْنِي." },
+            loneliness: { title: "عند الشعور بالوحدة", scripture: "«وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ»", source: "سورة الحديد - آية 4", action: "استشعر أنك في معيّة الله الذي يسمع دبيب النملة؛ افتح مصحفك واقرأ صفحة واحدة بتدبر كأن الله يخاطبك بها وحدك.", dua: "اللَّهُمَّ آنِسْ وَحْشَتِي فِي الدُّنْيَا وَالْآخِرَةِ، وَاجْعَلْنِي مِنَ الْمُقَرَّبِينَ." }
         };
+
+        const atharTasks = [
+            { task: "ادعُ بظهر الغيب لشخص أساء إليك أو بينك وبينه خصومة أن يغفر الله له ويصلح قلبه.", benefit: "تقول لك الملائكة: (آمين، ولك بمثل)؛ فينتزع الله الغل من صدرك ويجبر خاطرك." },
+            { task: "تصدق اليوم بمبلغ بسيط أو طعام بطريقة لا يعلمها حتى من أخذ الصدقة، ولا تخبر بها أحداً أبداً.", benefit: "صدقة السر تطفئ غضب الرب، وتجعلك في ظل الله يوم لا ظل إلا ظله." },
+            { task: "أزِل أذىً صغيراً من طريق الناس (حجراً، زجاجة، أو غصناً) بنية خالصة لله دون أن يراك أحد.", benefit: "بسبب غصن شوك أزاله رجل عن الطريق، شكر الله له فغفر له ذنوبه." },
+            { task: "اكظم غيظك في موقف تستطيع فيه الرد والانتصار لنفسك، واصفح لوجه الله تعالى.", benefit: "من كظم غيظاً وهو قادر على أن ينفذه، دعاه الله على رؤوس الخلائق يوم القيامة." },
+            { task: "اجبر خاطر شخص بسيط اليوم (عامل نظافة، بائع، أو قريب) بكلمة طيبة وابتسامة صادقة.", benefit: "أحب الأعمال إلى الله سرور تدخله على قلب مسلم." }
+        ];
+
+        let currentAtharIndex = 0;
+        let atharCompleted = parseInt(localStorage.getItem('atharCount') || '0');
+        document.getElementById('athar-count').innerText = atharCompleted;
+
+        function loadAthar() {
+            document.getElementById('athar-task').innerText = atharTasks[currentAtharIndex].task;
+            document.getElementById('athar-benefit').innerText = atharTasks[currentAtharIndex].benefit;
+        }
+        loadAthar();
+
+        function completeAthar() {
+            atharCompleted++;
+            localStorage.setItem('atharCount', atharCompleted);
+            document.getElementById('athar-count').innerText = atharCompleted;
+            nextAthar();
+        }
+
+        function nextAthar() {
+            window.speechSynthesis.cancel();
+            currentAtharIndex = (currentAtharIndex + 1) % atharTasks.length;
+            loadAthar();
+        }
+
         let currentTextToSpeak = "";
         function openRemedy(type) {
             window.speechSynthesis.cancel();
@@ -136,6 +196,7 @@
             document.getElementById('athar-screen').style.display = 'none';
             document.getElementById('remedy-screen').style.display = 'block';
         }
+
         function switchTab(tab) {
             window.speechSynthesis.cancel();
             document.getElementById('remedy-screen').style.display = 'none';
@@ -144,9 +205,19 @@
             document.getElementById('nav-home').classList.toggle('active', tab === 'home');
             document.getElementById('nav-athar').classList.toggle('active', tab === 'athar');
         }
+
         function speakText() {
             window.speechSynthesis.cancel();
             const utterance = new SpeechSynthesisUtterance(currentTextToSpeak);
+            utterance.lang = 'ar-SA';
+            utterance.rate = 0.9;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function speakAthar() {
+            window.speechSynthesis.cancel();
+            const text = "مهمة الخبيئة اليومية: " + atharTasks[currentAtharIndex].task + ". الأثر: " + atharTasks[currentAtharIndex].benefit;
+            const utterance = new SpeechSynthesisUtterance(text);
             utterance.lang = 'ar-SA';
             utterance.rate = 0.9;
             window.speechSynthesis.speak(utterance);

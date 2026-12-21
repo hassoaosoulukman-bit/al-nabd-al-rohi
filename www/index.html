@@ -74,6 +74,12 @@
             <div class="feeling-card" onclick="openRemedy('anxiety')"><span class="feeling-icon">🌪️</span><span class="feeling-name">قلق وتوتر</span></div>
             <div class="feeling-card" onclick="openRemedy('sadness')"><span class="feeling-icon">🌧️</span><span class="feeling-name">حزن وضيق</span></div>
             <div class="feeling-card" onclick="openRemedy('injustice')"><span class="feeling-icon">⚖️</span><span class="feeling-name">شعور بالظلم</span></div>
+            <div class="feeling-card" onclick="openRemedy('laziness')"><span class="feeling-icon">⏳</span><span class="feeling-name">فتور وكسل</span></div>
+            <div class="feeling-card" onclick="openRemedy('rizq')"><span class="feeling-icon">🌱</span><span class="feeling-name">همّ الرزق</span></div>
+            <div class="feeling-card" onclick="openRemedy('confusion')"><span class="feeling-icon">🧭</span><span class="feeling-name">حيرة في قرار</span></div>
+            <div class="feeling-card" onclick="openRemedy('future')"><span class="feeling-icon">🔮</span><span class="feeling-name">خوف من المستقبل</span></div>
+            <div class="feeling-card" onclick="openRemedy('insomnia')"><span class="feeling-icon">🌙</span><span class="feeling-name">صعوبة النوم</span></div>
+            <div class="feeling-card" onclick="openRemedy('loneliness')"><span class="feeling-icon">🕊️</span><span class="feeling-name">شعور بالوحدة</span></div>
         </div>
     </div>
 
@@ -224,7 +230,6 @@
             document.getElementById('remedy-screen').style.display = 'block';
         }
 
-        // تحميل قوائم القصص
         function renderStories() {
             const pList = document.getElementById('prophets-list');
             appData.prophets.forEach((item, index) => {
@@ -260,7 +265,6 @@
             document.getElementById('story-detail-screen').style.display = 'block';
         }
 
-        // قسم أثر
         let currentAtharIndex = 0;
         let atharCompleted = parseInt(localStorage.getItem('atharCount') || '0');
         document.getElementById('athar-count').innerText = atharCompleted;
